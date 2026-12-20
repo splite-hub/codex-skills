@@ -1,0 +1,4 @@
+interface:
+  display_name: "実装から現行仕様を調査"
+  short_description: "コメントを除外し、実行経路とコードの根拠から現行仕様を調査します"
+  default_prompt: "$executable-spec-investigation を使って、対象機能の現行仕様を調査し、調査結果と調査手順を簡潔に回答してください。"

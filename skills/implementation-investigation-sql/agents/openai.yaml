@@ -1,0 +1,4 @@
+interface:
+  display_name: "現行実装から調査SQLを作成"
+  short_description: "実行経路から現行仕様を確認し、結果の読み方を添えた保守調査SQLを作成します"
+  default_prompt: "$implementation-investigation-sql を使って、対象機能の現行実装を確認し、根拠と結果の見方を添えて調査SQLを作成してください。"

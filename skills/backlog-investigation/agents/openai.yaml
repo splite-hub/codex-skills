@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backlog課題の要約と調査手順"
+  short_description: "Backlog課題の仕様・挙動をコードから調べ、現データの確認に必要なSQLを作成する"
+  default_prompt: "$backlog-investigation で複数のBacklog課題を選んで要約し、仕様や挙動をコードから調査して、現在のデータ確認が必要な場合にSQLを作成してください。"
